@@ -1,24 +1,18 @@
-# Priyanka.exe Portfolio
+# Priyanka.exe — Personal Portfolio
 
-A responsive personal portfolio made with HTML5 and CSS3 only.
+A retro pixel-inspired personal portfolio built with HTML, CSS and JavaScript.
 
 ## Files
-- `index.html` — semantic website structure and content
-- `style.css` — theme, layout, typography, responsive styling and hover effects
+- `index.html` — page structure and portfolio sections
+- `style.css` — neon styling and responsive layouts
+- `script.js` — mobile navigation, project-card rendering and project filters
 
-## Sections
-Home, About, Education, Skills, Certificates, Internships, Projects, Hobbies and Contact.
+## Week 2 features
+- Responsive layout for mobile and desktop screens
+- Hamburger navigation menu for small screens
+- Project cards generated from a JavaScript array of objects
+- All, HTML/CSS and JavaScript project filters
+- Active filter styling and automatic mobile-menu closing after navigation
 
-## Week 1 requirements covered
-- Semantic `header`, `nav`, `main`, `section` and `footer`
-- CSS custom properties for colours and fonts
-- Anchor navigation to matching sections
-- Responsive project-card layout with gap, padding, border radius and hover effect
-- Accessible form labels and descriptive page metadata
-- Project cards link to the supplied live project websites
-
-## Run
-Open `index.html` in a browser. No JavaScript or framework is required.
-
-## Contact form note
-The form uses `mailto:` and opens the visitor's email application. It does not store messages on a server.
+## Run locally
+Open `index.html` in a web browser. No build tools or installation are required.

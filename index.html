@@ -12,7 +12,8 @@
 <body>
 <header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
 <a class="brand" href="#home">PRIYANKA.exe</a>
-<div class="navlinks">
+<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+<div class="navlinks" id="primary-nav">
 <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
 <a href="#certificates">Certificates</a><a href="#internships">Internships</a>
 <a href="#projects">Projects</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a>
@@ -57,17 +58,12 @@
 <article class="panel"><h3 class="green">04. CONTENT WRITING INTERNSHIP — MARPU FOUNDATION</h3><p class="orange">JUNE – JULY 2025</p><ul><li>Created informative content for online platforms.</li><li>Conducted research and assisted with articles and stories.</li><li>Collaborated on content planning and ideas.</li></ul></article>
 <article class="panel"><h3 class="green">05. CONTENT WRITING INTERNSHIP — INAMIGOS FOUNDATION</h3><p class="orange">2-WEEK PROGRAM</p><ul><li>Designed social-media visuals and written content.</li><li>Wrote articles, blog posts, newsletters and reports.</li><li>Researched topics and generated content ideas.</li></ul></article>
 </div></section>
-<section class="section wrap" id="projects"><h2 class="section-title">PROJECT PORTFOLIO</h2><p class="orange center">SELECT A PROJECT TO OPEN ITS LIVE WEBSITE ↗</p><div class="projects">
-<a href="https://hsc-chemistry-notes.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 01</small><h3>HSC Chemistry Notes</h3><p>HSC chemistry notes and study material.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://college-hack-finder.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 02</small><h3>College Hack Finder</h3><p>Useful college tips, resources and student hacks.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://class-schedule-planner.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 03</small><h3>Class Schedule Planner</h3><p>A weekly class schedule and study planner.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://skill-share-community.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 04</small><h3>Skill Share Community</h3><p>A community concept for sharing skills.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://eco-green-korea.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 05</small><h3>Eco Green Korea</h3><p>South Korea's eco-innovation initiatives.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://korean-knowledge-hub.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 06</small><h3>Korean Knowledge Hub</h3><p>A category-based Korean knowledge quiz.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://hongdae-art-gallery.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 07</small><h3>Hongdae Art Gallery</h3><p>A space to explore and share artwork.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://cs-glossary.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 08</small><h3>CS Glossary</h3><p>A glossary of computer-science terms.</p><b>OPEN PROJECT ↗</b></a>
-<a href="https://everyday-gratitude-journal.netlify.app/" target="_blank" rel="noopener noreferrer"><small>PROJECT 09</small><h3>Everyday Gratitude Journal</h3><p>A simple daily gratitude journal.</p><b>OPEN PROJECT ↗</b></a>
-</div></section>
+<section class="section wrap" id="projects"><h2 class="section-title">PROJECT PORTFOLIO</h2><p class="orange center">SELECT A PROJECT TO OPEN ITS LIVE WEBSITE ↗</p><div class="project-filters" role="group" aria-label="Filter projects">
+<button class="filter-btn active" type="button" data-filter="All" aria-pressed="true">ALL</button>
+<button class="filter-btn" type="button" data-filter="HTML/CSS" aria-pressed="false">HTML/CSS</button>
+<button class="filter-btn" type="button" data-filter="JavaScript" aria-pressed="false">JAVASCRIPT</button>
+</div>
+<div class="projects" id="projects-container" aria-live="polite"></div></section>
 <section class="section wrap" id="hobbies"><h2 class="section-title">HOBBIES!</h2><div class="stack">
 <article class="panel"><h3>🎨 ART</h3><p>I've enjoyed art since childhood. Creating and exploring different forms of art is one of my favourite ways to spend free time.</p></article>
 <article class="panel"><h3>🥊 SPORTS</h3><p>I enjoy sports and trying new activities, including boxing, basketball, badminton and chess.</p></article>
@@ -82,4 +78,5 @@
 </form></article></section>
 </main>
 <footer class="panel footer wrap"><h2>THANKS FOR VISITING!</h2><p>© 2026 Priyanka's Portfolio | All rights reserved</p><a href="#home">BACK TO TOP ↑</a></footer>
+<script src="script.js" defer></script>
 </body></html>
