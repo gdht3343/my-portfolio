@@ -1,18 +1,32 @@
-# Priyanka.exe — Personal Portfolio
+# Priyanka's Portfolio — Week 3
 
-A retro pixel-inspired personal portfolio built with HTML, CSS and JavaScript.
+A responsive portfolio website with dynamic project cards, live GitHub repositories, and a saved dark/light theme.
 
-## Files
-- `index.html` — page structure and portfolio sections
-- `style.css` — neon styling and responsive layouts
-- `script.js` — mobile navigation, project-card rendering and project filters
+## Features
 
-## Week 2 features
-- Responsive layout for mobile and desktop screens
-- Hamburger navigation menu for small screens
-- Project cards generated from a JavaScript array of objects
-- All, HTML/CSS and JavaScript project filters
-- Active filter styling and automatic mobile-menu closing after navigation
+- Responsive layout and mobile hamburger navigation
+- Project cards generated from a JavaScript array
+- Project filters: All, HTML/CSS and JavaScript
+- Public GitHub repositories loaded using `fetch()` and `async/await`
+- Loading and error messages for the GitHub API section
+- Dark/light theme toggle saved in `localStorage`
+
+## GitHub account
+
+The repository section currently fetches public repositories for **gdht3343**.
+
+If you use a different GitHub username, change `githubUsername` near the bottom of `script.js`.
 
 ## Run locally
-Open `index.html` in a web browser. No build tools or installation are required.
+
+1. Download or clone this repository.
+2. Open the folder in a code editor.
+3. Open `index.html` in a browser. For the most reliable local testing, use a simple local development server.
+4. Check the page at a mobile width (around 375px).
+5. Test the theme toggle, refresh the page, and confirm your choice remains saved.
+
+## Notes
+
+- The GitHub API endpoint is public and does not require a token for basic public repository data.
+- GitHub allows a limited number of unauthenticated API requests per hour, so avoid repeatedly refreshing while testing.
+- The live Render website is not changed by editing or pushing these GitHub files.
